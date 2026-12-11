@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Day_1",
+            "request": "launch",
+            "mainClass": "Day_1",
+            "projectName": "Java_4baf2331"
+        },
+        {
+            "type": "java",
             "name": "Greater",
             "request": "launch",
             "mainClass": "Greater",
